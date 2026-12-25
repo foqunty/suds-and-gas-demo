@@ -2,9 +2,9 @@
 
 <h3 align="center">Wash filthy cars by hand, or run a small gas station. A first-person job simulator that plays in your phone's browser</h3>
 
-<p align="center"><b><a href="https://suds-and-gas.onrender.com">Play it live</a></b> · <a href="docs/demo.mp4">60-second video</a></p>
+<p align="center"><b><a href="https://suds-and-gas.onrender.com">Play it live</a></b> · <a href="https://cdn.jsdelivr.net/gh/foqunty/suds-and-gas-demo@a1f04fa/docs/demo.mp4">60-second video</a></p>
 
-<p align="center"><a href="docs/demo.mp4"><img src="docs/demo-kapak.jpg" alt="Rinsing foam off a blue car" width="100%"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/foqunty/suds-and-gas-demo@a1f04fa/docs/demo.mp4"><img src="docs/demo-kapak.jpg" alt="Rinsing foam off a blue car" width="100%"></a></p>
 
 Turn your phone sideways. No install, no sign-up, no ads, no real money. The free server sleeps, so the first visit can take a minute.
 
