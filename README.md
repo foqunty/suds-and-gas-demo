@@ -44,7 +44,7 @@ These are computer players, not people.
 
 ## Known gaps
 
-- Not measured on a real phone yet, only on a Mac and the iPhone simulator.
+- Played on a real phone, a Mac and the iPhone simulator. Frame rate on the phone is not measured yet.
 - The RUSH HOUR board empties when the free server sleeps.
 - Your progress lives in your browser. Clear it and you start over.
 
